@@ -1,0 +1,572 @@
+Server started on port 8080
+cancel /source1Server started on port 8080
+Server started on port 8080
+Server started on port 8080
+Server started on port 8080
+Server started on port 8080
+Server started on port 8080
+[2025-05-27 20:50:10] [/source2/ERROR: No such file or directory] [/target2/ERROR: No such file or directory] [139665623774784] [PULL] [ERROR] [Invalid source_dir format: /source2/ERROR: No such file or directory]
+[2025-05-27 20:50:10] [/source1/ERROR: No such file or directory] [/target1/ERROR: No such file or directory] [139665632167488] [PULL] [ERROR] [Invalid source_dir format: /source1/ERROR: No such file or directory]
+Server started on port 8080
+[2025-06-01 18:31:57] [/source1/ERROR: No such file or directory] [/target1/ERROR: No such file or directory] [134967086544448] [PULL] [ERROR] [Invalid source_dir format: /source1/ERROR: No such file or directory]
+[2025-06-01 18:31:57] [/source2/ERROR: No such file or directory] [/target2/ERROR: No such file or directory] [134967069759040] [PULL] [ERROR] [Invalid source_dir format: /source2/ERROR: No such file or directory]
+Server started on port 8080
+[2025-06-01 18:33:13] [/source2/ERROR: No such file or directory] [/target2/ERROR: No such file or directory] [123140527089216] [PULL] [ERROR] [Invalid source_dir format: /source2/ERROR: No such file or directory]
+[2025-06-01 18:33:13] [/source1/ERROR: No such file or directory] [/target1/ERROR: No such file or directory] [123140535481920] [PULL] [ERROR] [Invalid source_dir format: /source1/ERROR: No such file or directory]
+[2025-06-01 18:33:31] Added file: /source1/ERROR: No such file or directory@127.0.0.1:8081 -> /target1/ERROR: No such file or directory@127.0.0.1:8082
+[2025-06-01 18:33:31] [/source1/ERROR: No such file or directory] [/target1/ERROR: No such file or directory] [123140518696512] [PULL] [ERROR] [Invalid source_dir format: /source1/ERROR: No such file or directory]
+Server started on port 8080
+Server started on port 8080
+[2025-06-01 19:08:46] [/source1/test2.txt] [/target1/test2.txt] [128027868526144] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-01 19:08:46] [/source1/test1.txt] [/target1/test1.txt] [128027868526144] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-01 19:09:14] [/source1/test2.txt] [/target1/test2.txt] [128027868526144] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-01 19:09:14] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-01 19:09:14] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-01 19:09:14] [/source1/test1.txt] [/target1/test1.txt] [128027860133440] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+Server started on port 8080
+[2025-06-01 19:38:21] [/source1/test1.txt] [/target1/test1.txt] [138488156505664] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-01 19:38:21] [/source1/test2.txt] [/target1/test2.txt] [138488164898368] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-01 19:38:21] [/source1/file2.txt] [/target1/file2.txt] [138488181683776] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-01 19:38:21] [/source1/file1.txtt] [/target1/file1.txtt] [138488173291072] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-01 19:38:45] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-01 19:38:45] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-01 19:38:45] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-01 19:38:45] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-01 19:38:45] [/source1/file1.txtt] [/target1/file1.txtt] [138488148112960] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-01 19:38:45] [/source1/file2.txt] [/target1/file2.txt] [138488156505664] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-01 19:38:45] [/source1/test2.txt] [/target1/test2.txt] [138488164898368] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-01 19:38:45] [/source1/test1.txt] [/target1/test1.txt] [138488181683776] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+Server started on port 8080
+[2025-06-01 20:15:10] [/source1/file1.txtt] [/target1/file1.txtt] [123687957165632] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-01 20:15:10] [/source1/test1.txt] [/target1/test1.txt] [123687957165632] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-01 20:15:10] [/source1/file2.txt] [/target1/file2.txt] [123687948772928] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-01 20:15:10] [/source1/test2.txt] [/target1/test2.txt] [123687940380224] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-01 20:15:38] No sync tasks found for /source1@127.0.0.1:8081
+Server started on port 8080
+[2025-06-01 20:35:45] [/source1/file1.txtt] [/target1/file1.txtt] [136657844041280] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-01 20:35:45] [/source1/test1.txt] [/target1/test1.txt] [136657844041280] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-01 20:35:45] [/source1/file2.txt] [/target1/file2.txt] [136657835648576] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-01 20:35:45] [/source1/test2.txt] [/target1/test2.txt] [136657827255872] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-01 20:36:36] No sync tasks found for /source1@127.0.0.1:8081
+Server started on port 8080
+[2025-06-01 20:43:25] [/source1/file1.txtt] [/target1/file1.txtt] [130464620738112] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-01 20:43:25] [/source1/file2.txt] [/target1/file2.txt] [130464612345408] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-01 20:43:25] [/source1/test1.txt] [/target1/test1.txt] [130464461342272] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-01 20:43:25] [/source1/test2.txt] [/target1/test2.txt] [130464603952704] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-01 20:43:58] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-01 20:43:58] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-01 20:43:58] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-01 20:43:58] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-01 20:43:58] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [130464620738112] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-01 20:43:58] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [130464620738112] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-01 20:43:58] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [130464620738112] [PUSH] [ERROR] [Open error: No such file or directory]
+[2025-06-01 20:43:58] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [130464595560000] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-01 20:43:58] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [130464595560000] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-01 20:43:58] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [130464612345408] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-01 20:43:58] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [130464612345408] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-01 20:43:58] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [130464595560000] [PUSH] [ERROR] [Open error: No such file or directory]
+[2025-06-01 20:43:58] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [130464612345408] [PUSH] [ERROR] [Open error: No such file or directory]
+[2025-06-01 20:43:58] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [130464461342272] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-01 20:43:58] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [130464461342272] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-01 20:43:58] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [130464461342272] [PUSH] [ERROR] [Open error: No such file or directory]
+Server started on port 8080
+[2025-06-03 20:55:55] [/source1/test2.txt] [/target1/test2.txt] [126942346991168] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-03 20:55:55] [/source1/test1.txt] [/target1/test1.txt] [126942338598464] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-03 20:55:55] [/source1/file1.txtt] [/target1/file1.txtt] [126942363776576] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-03 20:55:55] [/source1/file2.txt] [/target1/file2.txt] [126942355383872] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-03 20:56:09] Shutting down manager...
+[2025-06-03 20:56:09] Waiting for all active workers to finish.
+[2025-06-03 20:56:09] Processing remaining queued tasks.
+[2025-06-03 20:56:09] Manager shutdown complete.
+Server started on port 8080
+[2025-06-05 12:06:55] [/source1/file1.txtt] [/target1/file1.txtt] [134211287643712] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 12:06:55] [/source1/test2.txt] [/target1/test2.txt] [134211270858304] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 12:06:55] [/source1/test1.txt] [/target1/test1.txt] [134211287643712] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 12:06:55] [/source1/file2.txt] [/target1/file2.txt] [134211279251008] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 12:08:11] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 12:08:11] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 12:08:11] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 12:08:11] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-05 12:08:11] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [134211262465600] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:08:11] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [134211262465600] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:08:11] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [134211262465600] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 12:08:11] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [134211254072896] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:08:11] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [134211254072896] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:08:11] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [134211254072896] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 12:08:11] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [134211270858304] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:08:11] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [134211270858304] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:08:11] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [134211270858304] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 12:08:11] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [134211287643712] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:08:11] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [134211287643712] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:08:11] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [134211287643712] [PUSH] [ERROR] [Connect error: Connection refused]
+Server started on port 8080
+[2025-06-05 12:12:02] [/source1/file1.txtt] [/target1/file1.txtt] [133710458385984] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 12:12:02] [/source1/file2.txt] [/target1/file2.txt] [133710449993280] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 12:12:02] [/source1/test2.txt] [/target1/test2.txt] [133710449993280] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 12:12:02] [/source1/test1.txt] [/target1/test1.txt] [133710458385984] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 12:12:29] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 12:12:29] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 12:12:29] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 12:12:29] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-05 12:12:29] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [133710458385984] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:12:29] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [133710458385984] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:12:29] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [133710458385984] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 12:12:29] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [133710441600576] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:12:29] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [133710441600576] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:12:29] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [133710441600576] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 12:12:29] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [133710317876800] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:12:29] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [133710317876800] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:12:29] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [133710317876800] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 12:12:29] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [133710449993280] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:12:29] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [133710449993280] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:12:29] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [133710449993280] [PUSH] [ERROR] [Connect error: Connection refused]
+Server started on port 8080
+[2025-06-05 12:15:34] [/source1/file1.txtt] [/target1/file1.txtt] [131074613044800] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 12:15:34] [/source1/file2.txt] [/target1/file2.txt] [131074621437504] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 12:15:34] [/source1/test2.txt] [/target1/test2.txt] [131074604652096] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 12:15:34] [/source1/test1.txt] [/target1/test1.txt] [131074596259392] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 12:16:04] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 12:16:04] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 12:16:04] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 12:16:04] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-05 12:16:04] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [131074613044800] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:16:04] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [131074613044800] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:16:04] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [131074621437504] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:16:04] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [131074621437504] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:16:04] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [131074613044800] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-05 12:16:04] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [131074621437504] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-05 12:16:04] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [131074587866688] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:16:04] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [131074587866688] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:16:04] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [131074587866688] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-05 12:16:04] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [131074604652096] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:16:04] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [131074604652096] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:16:04] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [131074604652096] [PUSH] [SUCCESS] [0 bytes pushed]
+Server started on port 8080
+[2025-06-05 12:25:06] [/source1/file2.txt] [/target1/file2.txt]
+[136010373523008] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 12:25:06] [/source1/file1.txtt] [/target1/file1.txtt]
+[136010381915712] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 12:25:06] [/source1/test2.txt] [/target1/test2.txt]
+[136010365130304] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 12:25:06] [/source1/test1.txt] [/target1/test1.txt]
+[136010356737600] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 12:25:28] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 12:25:28] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 12:25:28] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 12:25:28] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-05 12:25:28] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082]
+[136010381915712] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:25:28] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082]
+[136010373523008] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:25:28] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082]
+[136010381915712] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:25:28] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082]
+[136010373523008] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:25:28] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082]
+[136010365130304] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:25:28] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082]
+[136010365130304] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:25:28] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082]
+[136010356737600] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:25:28] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082]
+[136010356737600] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:25:28] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082]
+[136010381915712] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 12:25:28] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082]
+[136010356737600] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 12:25:28] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082]
+[136010365130304] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 12:25:28] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082]
+[136010373523008] [PUSH] [ERROR] [Connect error: Connection refused]
+Server started on port 8080
+[2025-06-05 12:30:29] [/source1/file1.txtt] [/target1/file1.txtt]
+[131975897675328] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 12:30:29] [/source1/test2.txt] [/target1/test2.txt]
+[131975880889920] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 12:30:29] [/source1/test1.txt] [/target1/test1.txt]
+[131975897675328] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 12:30:29] [/source1/file2.txt] [/target1/file2.txt]
+[131975889282624] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 12:30:56] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 12:30:56] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 12:30:56] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 12:30:56] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-05 12:30:56] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082]
+[131975872497216] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:30:56] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082]
+[131975872497216] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:30:56] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082]
+[131975897675328] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:30:56] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082]
+[131975897675328] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:30:56] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082]
+[131975864104512] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:30:56] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082]
+[131975864104512] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:30:56] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082]
+[131975897675328] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 12:30:56] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082]
+[131975872497216] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 12:30:56] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082]
+[131975880889920] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:30:56] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082]
+[131975880889920] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 12:30:56] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082]
+[131975864104512] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 12:30:56] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082]
+[131975880889920] [PUSH] [ERROR] [Connect error: Connection refused]
+Server started on port 8080
+[2025-06-05 12:34:41] [/source1/file1.txtt] [/target1/file1.txtt]
+[138126997583424] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 12:34:41] [/source1/file2.txt] [/target1/file2.txt]
+[138126989190720] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 12:34:41] [/source1/test2.txt] [/target1/test2.txt]
+[138126997583424] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 12:34:41] [/source1/test1.txt] [/target1/test1.txt]
+[138126980798016] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 12:35:05] Shutting down manager...
+[2025-06-05 12:35:05] Waiting for all active workers to finish.
+[2025-06-05 12:35:05] Processing remaining queued tasks.
+[2025-06-05 12:35:05] Manager shutdown complete.
+Server started on port 8080
+[2025-06-05 12:37:05] [/source1/file1.txtt] [/target1/file1.txtt]
+[126331423553088] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 12:37:05] [/source1/test2.txt] [/target1/test2.txt]
+[126331423553088] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 12:37:05] [/source1/test1.txt] [/target1/test1.txt]
+[126331423553088] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 12:37:05] [/source1/file2.txt] [/target1/file2.txt]
+[126331415160384] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 12:37:34] No sync tasks found for /source1@127.0.0.1:8081
+Server started on port 8080
+[2025-06-05 12:42:19] [/source1/file1.txtt] [/target1/file1.txtt]
+[124861494064704] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 12:42:19] [/source1/file2.txt] [/target1/file2.txt]
+[124861485672000] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 12:42:19] [/source1/test2.txt] [/target1/test2.txt]
+[124861494064704] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 12:42:19] [/source1/test1.txt] [/target1/test1.txt]
+[124861485672000] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 12:42:49] No sync tasks found for /source1@127.0.0.1:8081
+Server started on port 8080
+[2025-06-05 12:44:53] [/source1/file1.txtt] [/target1/file1.txtt] [124500802795072] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 12:44:53] [/source1/file2.txt] [/target1/file2.txt] [124500794402368] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 12:44:53] [/source1/test2.txt] [/target1/test2.txt] [124500786009664] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 12:44:53] [/source1/test1.txt] [/target1/test1.txt] [124500794402368] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 12:45:23] No sync tasks found for /source1@127.0.0.1:8081
+Server started on port 8080
+[2025-06-05 13:10:40] [/source1/file1.txtt] [/target1/file1.txtt] [128902745810496] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 13:10:40] [/source1/file2.txt] [/target1/file2.txt] [128902754203200] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 13:10:40] [/source1/test1.txt] [/target1/test1.txt] [128902737417792] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 13:10:40] [/source1/test2.txt] [/target1/test2.txt] [128902729025088] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 13:11:05] Directory not being synchronized: /source1@127.0.0.1:8081
+Server started on port 8080
+[2025-06-05 13:13:34] [/source1/file1.txtt] [/target1/file1.txtt] [126451506476608] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 13:13:34] [/source1/file2.txt] [/target1/file2.txt] [126451481298496] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 13:13:34] [/source1/test2.txt] [/target1/test2.txt] [126451489691200] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 13:13:34] [/source1/test1.txt] [/target1/test1.txt] [126451498083904] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+Server started on port 8080
+[2025-06-05 13:14:22] [/source1/file1.txtt] [/target1/file1.txtt] [130475456722496] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 13:14:22] [/source1/test2.txt] [/target1/test2.txt] [130475431544384] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 13:14:22] [/source1/test1.txt] [/target1/test1.txt] [130475439937088] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 13:14:22] [/source1/file2.txt] [/target1/file2.txt] [130475448329792] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 13:14:48] Directory not being synchronized: /source1@127.0.0.1:8081
+Server started on port 8080
+[2025-06-05 13:30:57] [/source1/file1.txtt] [/target1/file1.txtt] [131855636489792] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 13:30:57] [/source1/test2.txt] [/target1/test2.txt] [131855644882496] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 13:30:57] [/source1/test1.txt] [/target1/test1.txt] [131855619704384] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 13:30:57] [/source1/file2.txt] [/target1/file2.txt] [131855628097088] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 13:31:46] Directory not being synchronized: /source1@127.0.0.1:8081
+Server started on port 8080
+[2025-06-05 13:35:21] [/source1/file1.txtt] [/target1/file1.txtt] [124432500651584] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 13:35:21] [/source1/file2.txt] [/target1/file2.txt] [124432500651584] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 13:35:21] [/source1/test2.txt] [/target1/test2.txt] [124432500651584] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 13:35:21] [/source1/test1.txt] [/target1/test1.txt] [124432500651584] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 13:35:47] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 13:35:47] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 13:35:47] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 13:35:47] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-05 13:35:47] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [124432500651584] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:35:47] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [124432500651584] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:35:47] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [124432500651584] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-05 13:35:47] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [124432492258880] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:35:47] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [124432492258880] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:35:47] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [124432483866176] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:35:47] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [124432483866176] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:35:47] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [124432475473472] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:35:47] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [124432475473472] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:35:47] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [124432483866176] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-05 13:35:47] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [124432475473472] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-05 13:35:47] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [124432492258880] [PUSH] [SUCCESS] [0 bytes pushed]
+Server started on port 8080
+[2025-06-05 13:38:24] [/source1/file1.txtt] [/target1/file1.txtt] [132172988008000] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 13:38:24] [/source1/file2.txt] [/target1/file2.txt] [132173004793408] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 13:38:24] [/source1/test1.txt] [/target1/test1.txt] [132172996400704] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 13:38:24] [/source1/test2.txt] [/target1/test2.txt] [132173013186112] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 13:38:48] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 13:38:48] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 13:38:48] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 13:38:48] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-05 13:38:48] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [132172996400704] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:38:48] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [132172996400704] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:38:48] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [132172988008000] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:38:48] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [132172988008000] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:38:48] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [132172979615296] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:38:48] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [132172996400704] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 13:38:48] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [132172979615296] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:38:48] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [132172988008000] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 13:38:48] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [132173004793408] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:38:48] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [132173004793408] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 13:38:48] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [132172979615296] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 13:38:48] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [132173004793408] [PUSH] [ERROR] [Connect error: Connection refused]
+Server started on port 8080
+[2025-06-05 13:41:36] [/source1/file1.txtt] [/target1/file1.txtt] [127653352830528] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 13:41:36] [/source1/test2.txt] [/target1/test2.txt] [127653352830528] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 13:41:36] [/source1/test1.txt] [/target1/test1.txt] [127653352830528] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 13:41:36] [/source1/file2.txt] [/target1/file2.txt] [127653344437824] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 13:42:02] Directory not being synchronized: /source1@127.0.0.1:8081
+Server started on port 8080
+[2025-06-05 14:39:58] [/source1/file1.txtt] [/target1/file1.txtt] [132964461573696] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 14:39:58] [/source1/file2.txt] [/target1/file2.txt] [132964461573696] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 14:39:58] [/source1/test1.txt] [/target1/test1.txt] [132964461573696] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 14:39:58] [/source1/test2.txt] [/target1/test2.txt] [132964453180992] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+Server started on port 8080
+[2025-06-05 14:47:41] [/source1/test1.txt] [/target1/test1.txt] [137619579061824] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 14:47:41] [/source1/file1.txtt] [/target1/file1.txtt] [137619604239936] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 14:47:41] [/source1/test2.txt] [/target1/test2.txt] [137619587454528] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 14:47:41] [/source1/file2.txt] [/target1/file2.txt] [137619595847232] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 14:48:27] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 14:48:27] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 14:48:27] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 14:48:27] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-05 14:48:27] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [137619570669120] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 14:48:27] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [137619570669120] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 14:48:27] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [137619604239936] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 14:48:27] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [137619604239936] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 14:48:27] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [137619604239936] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 14:48:27] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [137619570669120] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 14:48:27] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [137619579061824] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 14:48:27] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [137619579061824] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 14:48:27] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [137619579061824] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 14:48:27] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [137619595847232] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 14:48:27] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [137619595847232] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 14:48:27] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [137619595847232] [PUSH] [ERROR] [Connect error: Connection refused]
+Server started on port 8080
+[2025-06-05 15:00:00] [/source1/file2.txt] [/target1/file2.txt] [125134264329792] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 15:00:00] [/source1/file1.txtt] [/target1/file1.txtt] [125134272722496] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 15:00:00] [/source1/test1.txt] [/target1/test1.txt] [125134264329792] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 15:00:00] [/source1/test2.txt] [/target1/test2.txt] [125134255937088] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 15:00:25] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 15:00:25] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 15:00:25] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 15:00:25] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-05 15:00:25] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [125134113326656] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:00:25] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [125134113326656] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:00:25] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [125134113326656] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 15:00:25] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [125134272722496] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:00:25] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [125134272722496] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:00:25] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [125134272722496] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 15:00:25] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [125134104933952] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:00:25] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [125134104933952] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:00:25] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [125134104933952] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 15:00:25] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [125134264329792] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:00:25] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [125134264329792] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:00:25] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [125134264329792] [PUSH] [ERROR] [Connect error: Connection refused]
+Server started on port 8080
+[2025-06-05 15:28:47] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8081] [126822612198976] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:28:47] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8081] [126822612198976] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:28:47] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8081] [126822612198976] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-05 15:28:47] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8081] [126822595413568] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:28:47] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8081] [126822595413568] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:28:47] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8081] [126822595413568] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-05 15:28:47] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8081] [126822603806272] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:28:47] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8081] [126822603806272] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:28:47] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8081] [126822603806272] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-05 15:28:47] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8081] [126822620591680] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:28:47] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8081] [126822620591680] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:28:47] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8081] [126822620591680] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-05 15:29:17] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 15:29:17] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 15:29:17] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 15:29:17] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-05 15:29:17] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [126822587020864] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:29:17] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [126822587020864] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:29:17] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [126822612198976] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:29:17] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [126822612198976] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:29:17] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [126822603806272] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:29:17] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [126822603806272] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:29:17] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [126822595413568] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:29:17] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [126822595413568] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-05 15:29:17] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [126822587020864] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 15:29:17] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [126822612198976] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 15:29:17] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [126822603806272] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-05 15:29:17] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [126822595413568] [PUSH] [ERROR] [Connect error: Connection refused]
+Server started on port 8080
+[2025-06-05 15:36:29] Directory not being synchronized: /source1@127.0.0.1:8081
+Server started on port 8080
+Server started on port 8080
+[2025-06-05 15:40:10] [/source1/file1.txtt] [/target1/file1.txtt] [123754235557440] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 15:40:10] [/source1/test1.txt] [/target1/test1.txt] [123754235557440] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 15:40:10] [/source1/file2.txt] [/target1/file2.txt] [123754227164736] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 15:40:10] [/source1/test2.txt] [/target1/test2.txt] [123754218772032] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 15:40:32] Directory not being synchronized: /source1@127.0.0.1:8081
+Server started on port 8080
+[2025-06-05 15:42:40] [/source1/test2.txt] [/target1/test2.txt] [130975803627072] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-05 15:42:40] [/source1/file1.txtt] [/target1/file1.txtt] [130975820412480] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-05 15:42:40] [/source1/file2.txt] [/target1/file2.txt] [130975812019776] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-05 15:42:40] [/source1/test1.txt] [/target1/test1.txt] [130975795234368] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-05 15:43:06] Shutting down manager...
+[2025-06-05 15:43:06] Waiting for all active workers to finish.
+[2025-06-05 15:43:06] Processing remaining queued tasks.
+[2025-06-05 15:43:06] Manager shutdown complete.
+[2025-06-06 13:44:30] [/source1/file1.txtt] [/target1/file1.txtt] [129283055941184] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-06 13:44:30] [/source1/test2.txt] [/target1/test2.txt] [129283039155776] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-06 13:44:30] [/source1/file2.txt] [/target1/file2.txt] [129283047548480] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-06 13:44:30] [/source1/test1.txt] [/target1/test1.txt] [129283030763072] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-06 13:45:03] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-06 13:45:03] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-06 13:45:03] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-06 13:45:03] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-06 13:45:03] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [129283022370368] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-06 13:45:03] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [129283022370368] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-06 13:45:03] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [129283047548480] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-06 13:45:03] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [129283047548480] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-06 13:45:03] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [129283022370368] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-06 13:45:03] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [129283047548480] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-06 13:45:03] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [129283039155776] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-06 13:45:03] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [129283039155776] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-06 13:45:03] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [129283039155776] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-06 13:45:03] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [129283055941184] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-06 13:45:03] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [129283055941184] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-06 13:45:03] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [129283055941184] [PUSH] [ERROR] [Connect error: Connection refused]
+[2025-06-06 13:47:15] [/source1/file1.txtt] [/target1/file1.txtt] [132362167907904] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-06 13:47:15] [/source1/file2.txt] [/target1/file2.txt] [132362159515200] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-06 13:47:15] [/source1/test2.txt] [/target1/test2.txt] [132362167907904] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-06 13:47:15] [/source1/test1.txt] [/target1/test1.txt] [132362151122496] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-06 13:48:59] [/source1/file1.txtt] [/target1/file1.txtt] [135219013219904] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-06 13:48:59] [/source1/file2.txt] [/target1/file2.txt] [135219004827200] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-06 13:48:59] [/source1/test2.txt] [/target1/test2.txt] [135218925139520] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-06 13:56:50] [/source1/file1.txtt] [/target1/file1.txtt] [139479515919936] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-06 13:56:50] [/source1/test2.txt] [/target1/test2.txt] [139479398479424] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-06 13:56:50] [/source1/file2.txt] [/target1/file2.txt] [139479507527232] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-06 13:56:50] [/source1/test1.txt] [/target1/test1.txt] [139479499134528] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-06 14:03:13] [/source1/file1.txtt] [/target1/file1.txtt] [133147670865472] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-06 14:03:13] [/source1/file2.txt] [/target1/file2.txt] [133147679258176] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-06 14:03:13] [/source1/test2.txt] [/target1/test2.txt] [133147662472768] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-06 14:03:13] [/source1/test1.txt] [/target1/test1.txt] [133147654080064] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-06 14:03:38] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-06 14:03:38] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-06 14:03:38] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-06 14:03:38] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-06 14:03:38] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [133147670865472] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-06 14:03:38] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [133147670865472] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-06 14:03:38] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [133147670865472] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-06 14:03:38] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [133147645687360] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-06 14:03:38] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [133147645687360] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-06 14:03:38] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [133147645687360] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-06 14:03:38] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [133147662472768] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-06 14:03:38] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [133147662472768] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-06 14:03:38] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [133147662472768] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-06 14:03:38] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [133147679258176] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-06 14:03:38] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [133147679258176] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-06 14:03:38] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [133147679258176] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-06 14:05:21] [/source1/file1.txtt] [/target1/file1.txtt] [131615332234816] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-06 14:05:21] [/source1/file2.txt] [/target1/file2.txt] [131615323842112] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-06 14:05:21] [/source1/test1.txt] [/target1/test1.txt] [131615237858880] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-06 14:05:21] [/source1/test2.txt] [/target1/test2.txt] [131615246251584] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-06 14:15:51] [/source1/file1.txtt] [/target1/file1.txtt] [130685379540544] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-06 14:15:51] [/source1/file2.txt] [/target1/file2.txt] [130685371147840] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-06 14:15:51] [/source1/test2.txt] [/target1/test2.txt] [130685362755136] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-06 14:15:51] [/source1/test1.txt] [/target1/test1.txt] [130685354362432] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-07 16:55:11] [/source1/file1.txtt] [/target1/file1.txtt] [136335478224448] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-07 16:55:11] [/source1/test1.txt] [/target1/test1.txt] [136335444653632] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-07 16:55:11] [/source1/test2.txt] [/target1/test2.txt] [136335461439040] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-07 16:55:11] [/source1/file2.txt] [/target1/file2.txt] [136335469831744] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-07 16:57:13] [/source1/file1.txtt] [/target1/file1.txtt] [124914759628352] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-07 16:57:13] [/source1/file2.txt] [/target1/file2.txt] [124914751235648] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-07 16:57:13] [/source1/test2.txt] [/target1/test2.txt] [124914742842944] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-07 16:57:13] [/source1/test1.txt] [/target1/test1.txt] [124914759628352] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-08 15:10:43] [/source1/file1.txtt] [/target1/file1.txtt] [131512659867200] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-08 15:10:43] [/source1/file2.txt] [/target1/file2.txt] [131512651474496] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-08 15:10:43] [/source1/test2.txt] [/target1/test2.txt] [131512569689664] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-08 15:10:43] [/source1/test1.txt] [/target1/test1.txt] [131512561296960] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-08 15:11:20] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-08 15:11:20] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-08 15:11:20] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-08 15:11:20] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-08 15:11:20] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [131512552904256] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:11:20] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [131512552904256] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:11:20] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [131512552904256] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 15:11:20] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [131512561296960] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:11:20] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [131512561296960] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:11:20] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [131512561296960] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 15:11:20] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [131512659867200] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:11:20] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [131512659867200] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:11:20] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [131512659867200] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 15:11:20] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [131512651474496] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:11:20] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [131512651474496] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:11:20] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [131512651474496] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 15:44:47] [/source1/file1.txtt] [/target1/file1.txtt] [124272511022656] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-08 15:44:47] [/source1/file2.txt] [/target1/file2.txt] [124272502629952] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-08 15:44:47] [/source1/test2.txt] [/target1/test2.txt] [124272494237248] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-08 15:44:47] [/source1/test1.txt] [/target1/test1.txt] [124272485844544] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-08 15:45:15] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-08 15:45:15] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-08 15:45:15] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-08 15:45:15] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-08 15:45:15] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [124272477451840] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:45:15] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [124272477451840] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:45:15] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [124272511022656] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:45:15] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [124272511022656] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:45:15] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [124272477451840] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 15:45:15] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [124272502629952] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:45:15] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [124272502629952] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:45:15] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [124272494237248] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:45:15] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [124272494237248] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 15:45:15] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [124272502629952] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 15:45:15] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [124272494237248] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 15:45:15] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [124272511022656] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 16:43:00] [/source1/file1.txtt] [/target1/file1.txtt] [138047096092224] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-08 16:43:00] [/source1/test1.txt] [/target1/test1.txt] [138047079306816] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-08 16:43:00] [/source1/test2.txt] [/target1/test2.txt] [138046945089088] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-08 16:43:00] [/source1/file2.txt] [/target1/file2.txt] [138047087699520] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-08 17:11:43] [/source1/file1.txtt] [/target1/file1.txtt] [123774930249280] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-08 17:11:43] [/source1/file2.txt] [/target1/file2.txt] [123774921856576] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-08 17:11:43] [/source1/test2.txt] [/target1/test2.txt] [123774938641984] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-08 17:11:43] [/source1/test1.txt] [/target1/test1.txt] [123774913463872] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-08 17:12:09] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-08 17:12:09] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-08 17:12:09] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-08 17:12:09] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-08 17:12:09] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [123774905071168] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:12:09] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [123774905071168] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:12:09] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [123774930249280] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:12:09] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [123774930249280] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:12:09] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [123774905071168] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 17:12:09] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [123774921856576] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:12:09] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [123774921856576] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:12:09] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [123774930249280] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 17:12:09] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [123774921856576] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 17:12:09] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [123774913463872] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:12:09] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [123774913463872] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:12:09] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [123774913463872] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 17:22:38] [/source1/test1.txt] [/target1/test1.txt] [123657464559168] [PULL] [ERROR] [Invalid source_dir format: /source1/test1.txt]
+[2025-06-08 17:22:38] [/source1/test2.txt] [/target1/test2.txt] [123657481344576] [PULL] [ERROR] [Invalid source_dir format: /source1/test2.txt]
+[2025-06-08 17:22:38] [/source1/file2.txt] [/target1/file2.txt] [123657489737280] [PULL] [ERROR] [Invalid source_dir format: /source1/file2.txt]
+[2025-06-08 17:22:38] [/source1/file1.txtt] [/target1/file1.txtt] [123657498129984] [PULL] [ERROR] [Invalid source_dir format: /source1/file1.txtt]
+[2025-06-08 17:23:09] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-08 17:23:09] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-08 17:23:09] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-08 17:23:09] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+[2025-06-08 17:23:09] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [123657464559168] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:23:09] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [123657464559168] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:23:09] [/source1/file2.txt@127.0.0.1:8081] [/target1/file2.txt@127.0.0.1:8082] [123657464559168] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 17:23:09] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [123657481344576] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:23:09] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [123657481344576] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:23:09] [/source1/file1.txtt@127.0.0.1:8081] [/target1/file1.txtt@127.0.0.1:8082] [123657481344576] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 17:23:09] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [123657489737280] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:23:09] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [123657489737280] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:23:09] [/source1/test1.txt@127.0.0.1:8081] [/target1/test1.txt@127.0.0.1:8082] [123657489737280] [PUSH] [SUCCESS] [0 bytes pushed]
+[2025-06-08 17:23:09] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [123657472951872] [PULL] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:23:09] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [123657472951872] [PUSH] [SUCCESS] [6 bytes transferred]
+[2025-06-08 17:23:09] [/source1/test2.txt@127.0.0.1:8081] [/target1/test2.txt@127.0.0.1:8082] [123657472951872] [PUSH] [SUCCESS] [0 bytes pushed]

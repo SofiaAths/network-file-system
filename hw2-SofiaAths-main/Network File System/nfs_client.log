@@ -1,0 +1,22 @@
+[2025-06-08 17:22:38] LIST /source1
+
+[2025-06-08 17:22:38] LIST /source2
+
+[2025-06-08 17:23:09] LIST /source1
+
+[2025-06-08 17:23:09] PULL /source1/file2.txt
+
+[2025-06-08 17:23:09] PULL /source1/file1.txtt
+
+[2025-06-08 17:23:09] PUSH /target1/file2.txt
+
+[2025-06-08 17:23:09] PULL /source1/test1.txt
+
+[2025-06-08 17:23:09] PUSH /target1/file1.txtt
+
+[2025-06-08 17:23:09] PULL /source1/test2.txt
+
+[2025-06-08 17:23:09] PUSH /target1/test1.txt
+
+[2025-06-08 17:23:09] PUSH /target1/test2.txt
+

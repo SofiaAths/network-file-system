@@ -1,0 +1,254 @@
+[2025-05-27 16:48:45] Command add /dir1@1.2.3.4:8080 /dir2@4.5.6.7:8090
+[2025-05-27 16:48:45] Unknown command: add
+
+[2025-05-27 17:07:52] Command add /dir1@1.2.3.4:8080 /dir2@4.5.6.7:8090
+[2025-05-27 17:10:01] Failed to connect to nfs_client at 1.2.3.4:8080
+
+[2025-05-27 17:24:58] Command add /dir1@1.2.3.4:8080 /dir2@4.5.6.7:8090
+[2025-05-27 17:27:10] Failed to connect to nfs_client at 1.2.3.4:8080
+
+[2025-05-27 18:33:56] Command add /dir1@1.2.3.4:8080 /dir2@4.5.6.7:8090
+[2025-05-27 18:33:56] Unknown command: add
+
+[2025-05-27 20:51:12] Command 
+[2025-05-27 20:53:24] Command add /dir1@127.0.0.1:8080 /dir2@127.0.0.1:8090
+[2025-06-01 18:32:13] Command add /dir1@1.2.3.4:8080 /dir2@4.5.6.7:8090
+[2025-06-01 18:33:31] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-01 18:33:31] [2025-06-01 18:33:31] Added file: /source1/ERROR: No such file or directory@127.0.0.1:8081 -> /target1/ERROR: No such file or directory@127.0.0.1:8082
+
+[2025-06-01 18:55:55] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-01 18:55:55] Failed to get file list from nfs_client
+
+[2025-06-01 19:09:14] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-01 19:09:14] [2025-06-01 19:09:14] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-01 19:09:14] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-01 19:38:45] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-01 19:38:45] [2025-06-01 19:38:45] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-01 19:38:45] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-01 19:38:45] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-01 19:38:45] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-01 19:39:33] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-01 19:39:33] 
+[2025-06-01 20:13:47] Command cancel /source1@127.0.0.1:8081
+[2025-06-01 20:15:38] Command cancel /source1@127.0.0.1:8081
+[2025-06-01 20:15:38] No sync tasks found for /source1@127.0.0.1:8081
+
+[2025-06-01 20:15:51] Command cancel /source1@127.0.0.1:8081
+[2025-06-01 20:15:51] 
+[2025-06-01 20:36:36] Command cancel /source1@127.0.0.1:8081
+[2025-06-01 20:36:36] No sync tasks found for /source1@127.0.0.1:8081
+
+[2025-06-01 20:43:58] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-01 20:43:58] [2025-06-01 20:43:58] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-01 20:43:58] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-01 20:43:58] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-01 20:43:58] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-01 20:44:42] Command cancel /source1@127.0.0.1:8081
+[2025-06-01 20:44:42] 
+[2025-06-03 20:56:09] Command shutdown
+[2025-06-03 20:56:09] [2025-06-03 20:56:09] Shutting down manager...
+[2025-06-03 20:56:09] Waiting for all active workers to finish.
+[2025-06-03 20:56:09] Processing remaining queued tasks.
+[2025-06-03 20:56:09] Manager shutdown complete.
+
+[2025-06-05 12:08:11] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-05 12:08:11] [2025-06-05 12:08:11] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 12:08:11] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 12:08:11] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 12:08:11] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-05 12:08:11] Command 
+[2025-06-05 12:08:11] 
+[2025-06-05 12:10:35] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 12:10:35] 
+[2025-06-05 12:12:29] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-05 12:12:29] [2025-06-05 12:12:29] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 12:12:29] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 12:12:29] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 12:12:29] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-05 12:12:52] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 12:12:52] 
+[2025-06-05 12:13:12] Command shutdown
+[2025-06-05 12:16:04] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-05 12:16:04] [2025-06-05 12:16:04] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 12:16:04] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 12:16:04] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 12:16:04] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-05 12:16:16] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 12:16:16] 
+[2025-06-05 12:16:27] Command shutdown
+[2025-06-05 12:25:28] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-05 12:25:28] [2025-06-05 12:25:28] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 12:25:28] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 12:25:28] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 12:25:28] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-05 12:30:56] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-05 12:30:56] [2025-06-05 12:30:56] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 12:30:56] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 12:30:56] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 12:30:56] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-05 12:31:50] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 12:31:50] 
+[2025-06-05 12:32:08] Command shutdown
+[2025-06-05 12:35:05] Command shutdown
+[2025-06-05 12:35:05] [2025-06-05 12:35:05] Shutting down manager...
+[2025-06-05 12:35:05] Waiting for all active workers to finish.
+[2025-06-05 12:35:05] Processing remaining queued tasks.
+[2025-06-05 12:35:05] Manager shutdown complete.
+
+[2025-06-05 12:37:34] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 12:37:34] No sync tasks found for /source1@127.0.0.1:8081
+
+[2025-06-05 12:42:49] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 12:42:49] No sync tasks found for /source1@127.0.0.1:8081
+
+[2025-06-05 12:45:23] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 12:45:23] No sync tasks found for /source1@127.0.0.1:8081
+
+[2025-06-05 13:11:05] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 13:11:05] [2025-06-05 13:11:05] Directory not being synchronized: /source1@127.0.0.1:8081
+
+[2025-06-05 13:14:48] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 13:14:48] [2025-06-05 13:14:48] Directory not being synchronized: /source1@127.0.0.1:8081
+
+[2025-06-05 13:31:46] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 13:31:46] [2025-06-05 13:31:46] Directory not being synchronized: /source1@127.0.0.1:8081
+
+[2025-06-05 13:35:47] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-05 13:35:47] [2025-06-05 13:35:47] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 13:35:47] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 13:35:47] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 13:35:47] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-05 13:35:56] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 13:35:56] 
+[2025-06-05 13:38:48] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-05 13:38:48] [2025-06-05 13:38:48] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 13:38:48] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 13:38:48] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 13:38:48] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-05 13:39:01] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 13:39:01] 
+[2025-06-05 13:42:02] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 13:42:02] [2025-06-05 13:42:02] Directory not being synchronized: /source1@127.0.0.1:8081
+
+[2025-06-05 14:48:27] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-05 14:48:27] [2025-06-05 14:48:27] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 14:48:27] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 14:48:27] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 14:48:27] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-05 14:48:40] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 14:48:40] 
+[2025-06-05 14:48:53] Command shutdown
+[2025-06-05 15:00:25] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-05 15:00:25] [2025-06-05 15:00:25] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 15:00:25] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 15:00:25] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 15:00:25] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-05 15:01:48] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 15:01:48] 
+[2025-06-05 15:02:44] Command shutdown
+[2025-06-05 15:29:17] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-05 15:29:17] [2025-06-05 15:29:17] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-05 15:29:17] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-05 15:29:17] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-05 15:29:17] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-05 15:36:29] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 15:36:29] [2025-06-05 15:36:29] Directory not being synchronized: /source1@127.0.0.1:8081
+
+[2025-06-05 15:40:32] Command cancel /source1@127.0.0.1:8081
+[2025-06-05 15:40:32] [2025-06-05 15:40:32] Directory not being synchronized: /source1@127.0.0.1:8081
+
+[2025-06-05 15:43:06] Command shutdown
+[2025-06-05 15:43:06] [2025-06-05 15:43:06] Shutting down manager...
+[2025-06-05 15:43:06] Waiting for all active workers to finish.
+[2025-06-05 15:43:06] Processing remaining queued tasks.
+[2025-06-05 15:43:06] Manager shutdown complete.
+
+[2025-06-06 13:45:03] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-06 13:45:03] [2025-06-06 13:45:03] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-06 13:45:03] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-06 13:45:03] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-06 13:45:03] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-06 13:45:53] Command cancel /source1@127.0.0.1:8081
+[2025-06-06 13:45:53] 
+[2025-06-06 13:47:40] Command cancel /source1@127.0.0.1:8081
+[2025-06-06 13:47:40] [/source1@127.0.0.1:8081] Directory not being synchronized: (null)
+
+[2025-06-06 13:57:26] Command 
+[2025-06-06 13:57:56] Command shutdown
+[2025-06-06 13:57:56] [2025-06-06 13:57:56] Shutting down manager...
+[2025-06-06 13:57:56] Waiting for all active workers to finish.
+[2025-06-06 13:57:56] Processing remaining queued tasks.
+[2025-06-06 13:57:56] Manager shutdown complete.
+
+[2025-06-06 14:03:38] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-06 14:03:38] [2025-06-06 14:03:38] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-06 14:03:38] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-06 14:03:38] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-06 14:03:38] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-06 14:05:41] Command shutdown
+[2025-06-06 14:05:41] [2025-06-06 14:05:41] Shutting down manager...
+[2025-06-06 14:05:41] Waiting for all active workers to finish.
+[2025-06-06 14:05:41] Processing remaining queued tasks.
+[2025-06-06 14:05:41] Manager shutdown complete.
+
+[2025-06-06 14:16:21] Command cancel /source1@127.0.0.1:8081
+[2025-06-06 14:16:21] [2025-06-06 14:16:21] Directory not being synchronized: /source1@127.0.0.1:8081
+
+[2025-06-07 16:55:55] Command cancel /source1@127.0.0.1:8081
+[2025-06-07 16:55:55] [2025-06-07 16:55:55] Directory not being synchronized: /source1@127.0.0.1:8081
+
+[2025-06-07 16:56:20] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-07 16:56:20] 
+[2025-06-07 16:57:43] Command     - Τερματικό 3: ./nfs_console -l console-log-file.txt -h 127.0.0.1 -p 8080
+[2025-06-07 16:57:43] Unknown command: -
+
+[2025-06-07 16:58:02] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-07 16:58:02] 
+[2025-06-07 16:58:02] Command 
+[2025-06-08 15:11:20] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-08 15:11:20] [2025-06-08 15:11:20] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-08 15:11:20] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-08 15:11:20] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-08 15:11:20] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-08 15:13:07] Command cancel /source1@127.0.0.1:8081
+[2025-06-08 15:13:07] 
+[2025-06-08 15:24:18] Command cancel /source1@127.0.0.1:8081
+[2025-06-08 15:24:18] [2025-06-08 15:24:18] Directory not being synchronized: /source1@127.0.0.1:8081
+
+[2025-06-08 15:25:19] Command shutdown
+[2025-06-08 15:25:19] [2025-06-08 15:25:19] Shutting down manager...
+[2025-06-08 15:25:19] Waiting for all active workers to finish.
+[2025-06-08 15:25:19] Processing remaining queued tasks.
+[2025-06-08 15:25:19] Manager shutdown complete.
+
+[2025-06-08 15:45:15] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-08 15:45:15] [2025-06-08 15:45:15] Added file: /source1/file1.txtt@127.0.0.1:8081 -> /target1/file1.txtt@127.0.0.1:8082
+[2025-06-08 15:45:15] Added file: /source1/file2.txt@127.0.0.1:8081 -> /target1/file2.txt@127.0.0.1:8082
+[2025-06-08 15:45:15] Added file: /source1/test2.txt@127.0.0.1:8081 -> /target1/test2.txt@127.0.0.1:8082
+[2025-06-08 15:45:15] Added file: /source1/test1.txt@127.0.0.1:8081 -> /target1/test1.txt@127.0.0.1:8082
+
+[2025-06-08 16:43:26] Command cancel /source1@127.0.0.1:8081
+[2025-06-08 16:43:26] [2025-06-08 16:43:26] Directory not being synchronized: /source1@127.0.0.1:8081
+
+[2025-06-08 17:12:09] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-08 17:12:36] Command cancel /source1@127.0.0.1:8081
+[2025-06-08 17:13:53] Command shutdown
+[2025-06-08 17:23:09] Command add /source1@127.0.0.1:8081 /target1@127.0.0.1:8082
+[2025-06-08 17:23:46] Command cancel /source1@127.0.0.1:8081
+[2025-06-08 17:24:23] Command shutdown
